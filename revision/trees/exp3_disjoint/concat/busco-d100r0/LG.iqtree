@@ -1,0 +1,133 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/gconcat/busco-d100r0/supermatrix.fa
+Type of analysis: tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 sequences with 80456 amino-acid sites
+Number of constant sites: 22562 (= 28.0427% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 22562 (= 28.0427% of all sites)
+Number of parsimony informative sites: 40931
+Number of distinct site patterns: 58969
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7029
+
+ Category  Relative_rate  Proportion
+  1         0.0748         0.2500
+  2         0.3649         0.2500
+  3         0.9259         0.2500
+  4         2.6344         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1876691.2576 (s.e. 5392.6764)
+Unconstrained log-likelihood (without tree): -825751.6307
+Number of free parameters (#branches + #model parameters): 44
+Akaike information criterion (AIC) score: 3753470.5153
+Corrected Akaike information criterion (AICc) score: 3753470.5645
+Bayesian information criterion (BIC) score: 3753879.5158
+
+Total tree length (sum of branch lengths): 17.9404
+Sum of internal branch lengths: 3.0277 (16.8761% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arub' is drawn at root
+
++-------------------Arub
+|
+|              +-----------------Bino
+|           +--|
+|           |  |              +----------Calb
+|           |  |           +--|
+|           |  |           |  +------Ssti
+|           |  |        +--|
+|           |  |        |  +-------Dhan
+|           |  +--------|
+|           |           +-------------Clus
+|        +--|
+|        |  |        +--------------Kcap
+|        |  |     +--|
+|        |  |     |  +------------------Opar
+|        |  |  +--|
+|        |  |  |  +------------------Kpha
+|        |  +--|
+|        |     +---------------Ptan
+|     +--|
+|     |  |              +--------------------Lsta
+|     |  |         +----|
+|     |  |         |    +-----------------------------Tcas
+|     |  +---------|
+|     |            |     +----------------Nful
+|     |            |  +--|
+|     |            |  |  +----------------------Ylip
+|     |            +--|
+|     |               +------------------Slig
++-----|
+|     |                   +------------Cgla
+|     |               +---|
+|     |               |   +---------Scer
+|     |          +----|
+|     |          |    |     +------------Egos
+|     |          |    |  +--|
+|     |          |    |  |  +-----------Klac
+|     |          |    +--|
+|     |          |       +----------Lthe
+|     |  +-------|
+|     |  |       +----------------------------------------Huva
+|     +--|
+|        +-------------Wano
+|
++------------------Scra
+
+Tree in newick format:
+
+(Arub:0.7518001875,((((Bino:0.6758316317,(((Calb:0.4311613034,Ssti:0.2875326169):0.0915237418,Dhan:0.3101255673):0.0763664884,Clus:0.5338603974):0.3661075911):0.1073519484,(((Kcap:0.5593864830,Opar:0.7275164472):0.1050082572,Kpha:0.7275222778):0.0737799394,Ptan:0.5990158191):0.1234867728):0.0509854540,((Lsta:0.7889951560,Tcas:1.1446506659):0.2208366912,((Nful:0.6483010630,Ylip:0.8860510228):0.0982897401,Slig:0.7244138669):0.0952399538):0.3852869457):0.0396355279,((((Cgla:0.5037445383,Scer:0.3878856321):0.1612487245,((Egos:0.5176778941,Klac:0.4774849424):0.0750796922,Lthe:0.4422885357):0.0586622276):0.2072272685,Huva:1.5348387443):0.3271172168,Wano:0.5331040512):0.1148067481):0.2496129917,Scra:0.7195897796);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/gctree/busco-d100r0/LG.treefile -m "LG+G4{0.702905}" --length 80456
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/gconcat/busco-d100r0/supermatrix.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/gconcat/busco-d100r0/supermatrix.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 15 07:02:25 2026
+Total CPU time used: 227.085 seconds (0h:3m:47s)
+Total wall-clock time used: 669.195 seconds (0h:11m:9s)
+

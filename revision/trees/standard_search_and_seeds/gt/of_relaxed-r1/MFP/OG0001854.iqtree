@@ -1,0 +1,257 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/aln/of_relaxed-r1/mafft/OG0001854.fa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 sequences with 401 amino-acid sites
+Number of constant sites: 154 (= 38.404% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 154 (= 38.404% of all sites)
+Number of parsimony informative sites: 182
+Number of distinct site patterns: 311
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.YEAST+F+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.YEAST+F+G4      -6659.794   13445.588 +        1   13469.517 +        1   13697.208 +    0.948
+Q.PFAM+G4         -6719.649   13527.298 - 1.81e-18   13538.421 - 1.09e-15   13703.032 +   0.0516
+Q.YEAST+G4        -6728.350   13544.701 - 3.01e-22   13555.824 - 1.81e-19   13720.435 - 8.58e-06
+Q.PFAM+F+G4       -6674.297   13474.594 - 5.03e-07   13498.523 - 5.03e-07   13726.214 - 4.77e-07
+LG+G4             -6734.038   13556.076 - 1.02e-24   13567.199 - 6.15e-22   13731.810 - 2.91e-08
+LG+F+G4           -6678.242   13482.483 - 9.74e-09   13506.412 - 9.74e-09   13734.103 - 9.23e-09
+WAG+G4            -6739.223   13566.446 -  5.7e-27   13577.569 - 3.44e-24   13742.180 - 1.63e-10
+WAG+F+G4          -6709.958   13545.916 - 1.64e-22   13569.845 - 1.64e-22   13797.536 - 1.55e-22
+JTT+G4            -6794.404   13676.809 - 6.18e-51   13687.932 - 3.73e-48   13852.543 - 1.76e-34
+JTT+F+G4          -6747.596   13621.192 - 7.38e-39   13645.121 - 7.38e-39   13872.812 -    7e-39
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.YEAST+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0991
+  pi(R) = 0.0512
+  pi(N) = 0.0494
+  pi(D) = 0.0768
+  pi(C) = 0.0033
+  pi(Q) = 0.0468
+  pi(E) = 0.0712
+  pi(G) = 0.0759
+  pi(H) = 0.0140
+  pi(I) = 0.0392
+  pi(L) = 0.1009
+  pi(K) = 0.0518
+  pi(M) = 0.0137
+  pi(F) = 0.0268
+  pi(P) = 0.0318
+  pi(S) = 0.0739
+  pi(T) = 0.0609
+  pi(W) = 0.0023
+  pi(Y) = 0.0439
+  pi(V) = 0.0673
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5681
+
+ Category  Relative_rate  Proportion
+  1         0.0466         0.2500
+  2         0.2941         0.2500
+  3         0.8641         0.2500
+  4         2.7952         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6639.0567 (s.e. 296.9256)
+Unconstrained log-likelihood (without tree): -2250.0484
+Number of free parameters (#branches + #model parameters): 63
+Akaike information criterion (AIC) score: 13404.1134
+Corrected Akaike information criterion (AICc) score: 13428.0422
+Bayesian information criterion (BIC) score: 13655.7330
+
+Total tree length (sum of branch lengths): 8.9204
+Sum of internal branch lengths: 2.2720 (25.4701% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arub' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++-----------Arub
+|
+|                               +----------Bino
+|                            +--| (83.2/82)
+|                            |  |  +-------Calb
+|                            |  +--| (88.9/95)
+|                            |     |  +---------Clus
+|                            |     +--| (9.5/51)
+|                            |        |  +--Dhan
+|                            |        +--| (68.5/94)
+|                            |           +--Ssti
+|                         +--| (65.3/49)
+|                         |  +-----------------Ptan
+|                      +--| (85.7/59)
+|                      |  |     +----------------Kcap
+|                      |  |  +--| (87.6/89)
+|                      |  |  |  +---------Kpha
+|                      |  +--| (39.1/50)
+|                      |     +----------Opar
+|                   +--| (88.7/64)
+|                   |  |         +-----------Lsta
+|                   |  |      +--| (51.4/81)
+|                   |  |      |  +----------------------Tcas
+|                   |  +------| (98/99)
+|                   |         |     +---------Nful
+|                   |         |  +--| (91.1/93)
+|                   |         |  |  +-----Slig
+|                   |         +--| (90.7/93)
+|                   |            +-------Ylip
+|           +-------| (95.1/97)
+|           |       +-------Wano
++-----------| (99.3/100)
+|           |                          +--Cgla
+|           |                       +--| (89.2/58)
+|           |                       |  +--------Scer
+|           |                    +--| (11.4/28)
+|           |                    |  +------Lthe
+|           |                 +--| (14.9/31)
+|           |                 |  +----Klac
+|           |            +----| (87.5/87)
+|           |            |    +---Egos
+|           +------------| (99.6/100)
+|                        +---------------------------Huva
+|
++---------Scra
+
+Tree in newick format:
+
+(Arub:0.3408776473,((((((Bino:0.3176489500,(Calb:0.2284553508,(Clus:0.2803727360,(Dhan:0.0875817615,Ssti:0.1043722856)68.5/94:0.0232533017)9.5/51:0.0424899468)88.9/95:0.0849652805)83.2/82:0.0375711172,Ptan:0.4817777829)65.3/49:0.0441854536,((Kcap:0.4759206768,Kpha:0.2880172213)87.6/89:0.1061240452,Opar:0.3114709141)39.1/50:0.0402432703)85.7/59:0.0562861701,((Lsta:0.3280993893,Tcas:0.6391581769)51.4/81:0.1065509211,((Nful:0.2696625206,Slig:0.1827356712)91.1/93:0.0927388610,Ylip:0.2255618183)90.7/93:0.1000901818)98/99:0.2042448134)88.7/64:0.0866058687,Wano:0.2355777960)95.1/97:0.2302270426,(((((Cgla:0.0930142358,Scer:0.2626185584)89.2/58:0.0730348170,Lthe:0.1984772790)11.4/28:0.0457741334,Klac:0.1471134183)14.9/31:0.0476861459,Egos:0.1257011726)87.5/87:0.1552457838,Huva:0.7506815488)99.6/100:0.3585750466)99.3/100:0.3361554305,Scra:0.2734967462);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6639.632032
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------Arub
+|
+|                               +----------Bino
+|                            +--| (82)
+|                            |  |  +-------Calb
+|                            |  +--| (95)
+|                            |     |  +---------Clus
+|                            |     +--| (51)
+|                            |        |  +--Dhan
+|                            |        +--| (94)
+|                            |           +--Ssti
+|                         +--| (49)
+|                         |  +-----------------Ptan
+|                      +--| (59)
+|                      |  |      +-----------------Kcap
+|                      |  |  +---| (89)
+|                      |  |  |   +---------Kpha
+|                      |  +--| (50)
+|                      |     +----------Opar
+|                   +--| (64)
+|                   |  |          +-----------Lsta
+|                   |  |      +---| (81)
+|                   |  |      |   +-----------------------Tcas
+|                   |  +------| (99)
+|                   |         |     +---------Nful
+|                   |         |  +--| (93)
+|                   |         |  |  +-----Slig
+|                   |         +--| (93)
+|                   |            +-------Ylip
+|          +--------| (97)
+|          |        +--------Wano
++----------| (100)
+|          |                    +--Cgla
+|          |                 +--| (58)
+|          |                 |  +--------Scer
+|          |            +----| (87)
+|          |            |    |     +----Egos
+|          |            |    |  +--| (41)
+|          |            |    |  |  +----Klac
+|          |            |    +--| (39)
+|          |            |       +------Lthe
+|          +------------| (100)
+|                       +----------------------------Huva
+|
++---------Scra
+
+
+Consensus tree in newick format: 
+
+(Arub:0.3276426973,((((((Bino:0.3086518848,(Calb:0.2223757402,(Clus:0.2746004311,(Dhan:0.0857871949,Ssti:0.1021027433)94:0.0227852276)51:0.0422212403)95:0.0849219869)82:0.0385962637,Ptan:0.4668093386)49:0.0426393682,((Kcap:0.4704760531,Kpha:0.2779299592)89:0.1037327001,Opar:0.3069847361)50:0.0398921614)59:0.0575068901,((Lsta:0.3207651830,Tcas:0.6226927663)81:0.1050553584,((Nful:0.2636550421,Slig:0.1794332131)93:0.0915117539,Ylip:0.2197317601)93:0.0986813033)99:0.1929017535)64:0.0796510522,Wano:0.2390430712)97:0.2502314818,(((Cgla:0.0939466299,Scer:0.2523145486)58:0.0675524575,((Egos:0.1486971014,Klac:0.1507151728)41:0.0467759131,Lthe:0.1903062127)39:0.0181599215)87:0.1501831566,Huva:0.7547524110)100:0.3566346744)100:0.2966873166,Scra:0.2712016066);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/std/gt/of_relaxed-r1/MFP/OG0001854.treefile -m "Q.YEAST+F+G4{0.568091}" --length 401
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/aln/of_relaxed-r1/mafft/OG0001854.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/aln/of_relaxed-r1/mafft/OG0001854.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 15 04:24:31 2026
+Total CPU time used: 34.391021 seconds (0h:0m:34s)
+Total wall-clock time used: 50.88320804 seconds (0h:0m:50s)
+
