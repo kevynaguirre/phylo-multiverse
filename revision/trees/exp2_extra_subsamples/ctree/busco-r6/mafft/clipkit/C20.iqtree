@@ -1,0 +1,140 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/concat/busco-r6/mafft/clipkit/supermatrix.fa
+Type of analysis: tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used site-specific frequency model please also cite: 
+
+Huai-Chun Wang, Edward Susko, Bui Quang Minh, and Andrew J. Roger (2018)
+Modeling site heterogeneity with posterior mean site frequency profiles
+accelerates accurate phylogenomic estimation. Syst. Biol., 67:216–235.
+https://doi.org/10.1093/sysbio/syx068
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 sequences with 37389 amino-acid sites
+Number of constant sites: 7185 (= 19.2169% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 7185 (= 19.2169% of all sites)
+Number of parsimony informative sites: 22701
+Number of distinct site patterns: 30659
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+SSF+F+G4
+
+State frequencies: (site specific frequencies)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5162
+
+ Category  Relative_rate  Proportion
+  1         0.0364         0.2500
+  2         0.2623         0.2500
+  3         0.8317         0.2500
+  4         2.8696         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -925538.6185 (s.e. 3432.9551)
+Unconstrained log-likelihood (without tree): -367959.1842
+Number of free parameters (#branches + #model parameters): 63
+Akaike information criterion (AIC) score: 1851203.2370
+Corrected Akaike information criterion (AICc) score: 1851203.4530
+Bayesian information criterion (BIC) score: 1851740.5723
+
+Total tree length (sum of branch lengths): 18.1486
+Sum of internal branch lengths: 3.1126 (17.1509% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arub' is drawn at root
+
++-----------------Arub
+|
+|             +--------------Bino
+|          +--|
+|          |  |             +-------Calb
+|          |  |          +--|
+|          |  |          |  +----Ssti
+|          |  |       +--|
+|          |  |       |  +----Dhan
+|          |  +-------|
+|          |          +----------Clus
+|       +--|
+|       |  |        +----------Kcap
+|       |  |     +--|
+|       |  |     |  +--------------Opar
+|       |  |  +--|
+|       |  |  |  +---------------Kpha
+|       |  +--|
+|       |     +-----------Ptan
+|    +--|
+|    |  |              +----------------Lsta
+|    |  |           +--|
+|    |  |           |  +------------------------------Tcas
+|    |  +-----------|
+|    |              |     +--------------Nful
+|    |              |  +--|
+|    |              |  |  +--------------------Ylip
+|    |              +--|
+|    |                 +--------------Slig
++----|
+|    |                      +---------Cgla
+|    |                  +---|
+|    |                  |   +------Scer
+|    |               +--|
+|    |               |  +---------Lthe
+|    |           +---|
+|    |           |   |  +----------Egos
+|    |           |   +--|
+|    |           |      +----------Klac
+|    |  +--------|
+|    |  |        +-----------------------------------------Huva
+|    +--|
+|       +-----------Wano
+|
++---------------Scra
+
+Tree in newick format:
+
+(Arub:0.7944800409,((((Bino:0.6599008219,(((Calb:0.3608471700,Ssti:0.2437920871):0.0806754301,Dhan:0.2489652836):0.0533508858,Clus:0.4941816401):0.3720023550):0.1130834377,(((Kcap:0.5200141633,Opar:0.6764964912):0.1109825524,Kpha:0.7354136384):0.0727223942,Ptan:0.5402527016):0.1421921189):0.0627413244,((Lsta:0.7562593199,Tcas:1.3632002644):0.1689925083,((Nful:0.6643878776,Ylip:0.9469174065):0.0746131911,Slig:0.6652241222):0.0768061536):0.5311816733):0.0454840175,(((((Cgla:0.4693213567,Scer:0.3456714215):0.1834967473,Lthe:0.4345147785):0.0402635481,(Egos:0.5088167195,Klac:0.4857938934):0.0612225788):0.1831832411,Huva:1.8615322960):0.4116841873,Wano:0.5273323050):0.1031542810):0.2248059814,Scra:0.7325975471);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/ctree/busco-r6/mafft/clipkit/C20.treefile -m "LG+SSF{1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}+F{0.0643564,0.0459202,0.050857,0.0610451,0.0101383,0.03724,0.0695063,0.0550178,0.0196695,0.0644225,0.0982702,0.077797,0.0198738,0.0429675,0.0427941,0.0781571,0.054981,0.011852,0.0313112,0.0638229}+G4{0.516161}" --length 37389
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/concat/busco-r6/mafft/clipkit/supermatrix.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/concat/busco-r6/mafft/clipkit/supermatrix.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 15 02:40:41 2026
+Total CPU time used: 344.343 seconds (0h:5m:44s)
+Total wall-clock time used: 212.683 seconds (0h:3m:32s)
+
