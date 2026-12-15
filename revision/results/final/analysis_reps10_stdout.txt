@@ -1,0 +1,54 @@
+300 trees; design cells with a tree: 300; expected 300
+                                component       R2                                                        test       F  p_perm  marginal_R2_inference
+                                orthology 0.015470 nested pseudo-F vs subsamples (whole-subsample permutation) 0.35536  0.8075                    NaN
+               subsample_within_orthology 0.587709       partial, reps permuted within orth x trim x inference     NaN  0.0010                    NaN
+                                 trimming 0.000058                                                     partial     NaN  0.6110                    NaN
+                                inference 0.052058                                                     partial     NaN  0.0010               0.052058
+               residual_incl_interactions 0.344705                                                                 NaN     NaN                    NaN
+                    orthology x inference 0.012936                                                         NaN     NaN     NaN                    NaN
+subsample x inference (beyond orth x inf) 0.307662                                                         NaN     NaN     NaN                    NaN
+ replicate  n_trees  R2_orthology  R2_inference   R2_trimming
+         0       30      0.671233  1.095890e-01  1.037789e-17
+         1       30      0.672727 -1.105147e-16 -7.513028e-17
+         2       30      0.184783  2.028986e-01  7.246377e-03
+         3       30      0.285714 -3.174603e-02  1.587302e-02
+         4       30      0.551440  3.292181e-02  1.371742e-03
+         5       30      0.785249  3.470716e-02  2.169197e-03
+         6       30      0.522593  4.715128e-02  1.768173e-02
+         7       30      0.229358  4.954128e-01  2.855978e-17
+         8       30      0.472222  2.592593e-01  4.062935e-17
+         9       30      0.146584  4.472050e-01  1.242236e-03
+orthology_set                 busco  of_relaxed   of_strict
+R2_fake_orthology count  120.000000  120.000000  120.000000
+                  mean     0.495118    0.508221    0.488619
+                  std      0.177519    0.215533    0.200583
+                  min      0.160000    0.095238    0.062500
+                  25%      0.349919    0.331429    0.327150
+                  50%      0.489165    0.447525    0.519944
+                  75%      0.615568    0.732156    0.627083
+                  max      0.960813    0.851628    1.000000
+R2_inference      count  120.000000  120.000000  120.000000
+                  mean     0.215084    0.081168    0.178231
+                  std      0.151746    0.145046    0.139384
+                  min     -0.029197   -0.170213   -0.164384
+                  25%      0.105594    0.006266    0.074074
+                  50%      0.202554    0.053387    0.161985
+                  75%      0.310191    0.120385    0.253082
+                  max      0.692308    0.656085    0.523810
+same_set    RF_diff_set  RF_same_set_diff_subsample
+inference                                          
+astral_LG      0.076500                    0.080741
+astral_MFP     0.084000                    0.087407
+concat_C20     0.030333                    0.032963
+concat_LG      0.030333                    0.032963
+concat_MFP     0.030667                    0.032963
+ALL            0.050367                    0.053407
+                                                 clade     freq  effect_orthology  sd_between_subsamples_within_set  effect_inference
+                                        Egos,Klac,Lthe 0.913333              0.16                          0.155371          0.183333
+                                             Egos,Klac 0.910000              0.05                          0.137383          0.250000
+                                             Nful,Ylip 0.786667              0.07                          0.306279          0.383333
+          Arub,Cgla,Egos,Huva,Klac,Lthe,Scer,Scra,Wano 0.693333              0.06                          0.404620          0.200000
+Arub,Bino,Calb,Clus,Dhan,Kcap,Kpha,Opar,Ptan,Scra,Ssti 0.306667              0.06                          0.404620          0.200000
+                                             Nful,Slig 0.213333              0.07                          0.306279          0.383333
+                                             Egos,Lthe 0.086667              0.06                          0.137796          0.250000
+                                        Cgla,Lthe,Scer 0.083333              0.15                          0.156950          0.166667

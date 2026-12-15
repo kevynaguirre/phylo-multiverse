@@ -1,0 +1,2 @@
+of_strict 50/50 Exp1 loci identical (gene membership) to an MCL-stage strict group; MCL pool size 933
+of_relaxed 50/50 Exp1 loci identical (gene membership) to an MCL-stage relaxed group; MCL pool size 1709

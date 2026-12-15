@@ -62,7 +62,7 @@ null = pd.read_csv(f"{RA}/null_orthology_R2.tsv", sep="\t")
 S["per_rep_R2_orth"] = per.R2_orthology.round(3).tolist(); S["null_R2_mean"] = null.R2_fake_orthology.mean()
 S["null_R2_range"] = [null.R2_fake_orthology.min(), null.R2_fake_orthology.max()]
 S["null_R2_by_set"] = null.groupby("orthology_set").R2_fake_orthology.mean().round(3).to_dict()
-S["null_frac_ge_0499"] = float((null.R2_fake_orthology >= 0.499).mean())
+S["null_frac_ge_0499"] = float((null.R2_fake_orthology >= 0.499).mean()); S["null_frac_ge_0327"] = float((null.R2_fake_orthology >= 0.327).mean())
 
 # ---------------- Experiment 3: locus gradient ----------------
 rows = []
@@ -91,11 +91,11 @@ json.dump(S, open(f"{OUTD}/reps_grad_summary.json", "w"), indent=1, default=floa
 fig = plt.figure(figsize=(7.0, 5.2))
 gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.05], width_ratios=[1.35, 1], hspace=0.62, wspace=0.42)
 a = fig.add_subplot(gs[0, 0]); b = fig.add_subplot(gs[0, 1]); c = fig.add_subplot(gs[1, :])
-comp = [("Orthology criterion", 49.9, 100 * vp.loc["orthology", "R2"]),
+comp = [("Orthology criterion", 32.6, 100 * vp.loc["orthology", "R2"]),
         ("Locus subsample\n(within criterion)", None, 100 * vp.loc["subsample_within_orthology", "R2"]),
-        ("Species-tree method\n& model", 30.4, 100 * max(vp.loc["inference", "R2"], 0)),
+        ("Species-tree method\n& model", 5.5, 100 * max(vp.loc["inference", "R2"], 0)),
         ("Subsample × method", None, 100 * vp.loc["subsample x inference (beyond orth x inf)", "R2"]),
-        ("Trimming", 0.4, 100 * max(vp.loc["trimming", "R2"], 0))]
+        ("Trimming", 3.7, 100 * max(vp.loc["trimming", "R2"], 0))]
 y = np.arange(len(comp))[::-1]; h = 0.36
 for yi, (lab, e1, e2) in zip(y, comp):
     if e1 is not None:
@@ -112,7 +112,7 @@ a.set_title("A", loc="left", weight="bold", fontsize=10)
 rng = np.random.default_rng(3)
 b.scatter(np.zeros(len(per)) + rng.uniform(-.06, .06, len(per)), 100 * per.R2_orthology, s=22, color=BLUE, zorder=3, edgecolor="white", lw=0.5)
 b.scatter(np.ones(len(null)) + rng.uniform(-.14, .14, len(null)), 100 * null.R2_fake_orthology, s=9, color=LIGHT, zorder=2)
-b.axhline(49.9, color=MUTED, lw=0.7, ls=(0, (3, 2))); b.text(0.5, 51, "Exp. 1 estimate", fontsize=6.2, color=MUTED, ha="center", va="bottom")
+b.axhline(32.6, color=MUTED, lw=0.7, ls=(0, (3, 2))); b.text(0.5, 33.8, "Exp. 1 estimate", fontsize=6.2, color=MUTED, ha="center", va="bottom")
 for xi, v in [(0, per.R2_orthology), (1, null.R2_fake_orthology)]:
     b.plot([xi - .25, xi + .25], [100 * v.mean()] * 2, color=INK, lw=1.2, zorder=4)
 b.set_xticks([0, 1], [f"Three criteria,\none subsample each\n(n = {len(per)})", f"Three subsamples\nof one criterion\n(null, n = {len(null)})"])

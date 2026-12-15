@@ -1,0 +1,40 @@
+  metric                  component     R2  CI95_low  CI95_high  boot_mean
+     nRF                  orthology 0.0155   -0.0060     0.1437     0.0540
+     nRF subsample_within_orthology 0.5877    0.4117     0.6680     0.5401
+     nRF                  inference 0.0521    0.0042     0.1279     0.0625
+     nRF                   trimming 0.0001   -0.0003     0.0012     0.0002
+     nRF      orthology_x_inference 0.0132   -0.0014     0.0878     0.0347
+     nRF      subsample_x_inference 0.3108    0.1856     0.4087     0.2874
+sqrt_nRF                  orthology 0.0132    0.0116     0.1110     0.0484
+sqrt_nRF subsample_within_orthology 0.5223    0.3608     0.5845     0.4781
+sqrt_nRF                  inference 0.0896    0.0595     0.1576     0.1025
+sqrt_nRF                   trimming 0.0002    0.0001     0.0012     0.0004
+sqrt_nRF      orthology_x_inference 0.0134    0.0152     0.0700     0.0360
+sqrt_nRF      subsample_x_inference 0.3309    0.2310     0.3774     0.3035
+{'subsamples_per_criterion': 3, 'delta': 0, 'mean_R2_orthology': np.float64(0.12930839311027673), 'power': np.float64(0.0375)}
+{'subsamples_per_criterion': 3, 'delta': 0.02, 'mean_R2_orthology': np.float64(0.13639309115865042), 'power': np.float64(0.06)}
+{'subsamples_per_criterion': 3, 'delta': 0.04, 'mean_R2_orthology': np.float64(0.14846817604564538), 'power': np.float64(0.07)}
+{'subsamples_per_criterion': 3, 'delta': 0.06, 'mean_R2_orthology': np.float64(0.17108340424483387), 'power': np.float64(0.1075)}
+{'subsamples_per_criterion': 3, 'delta': 0.08, 'mean_R2_orthology': np.float64(0.19393506362783802), 'power': np.float64(0.2)}
+{'subsamples_per_criterion': 3, 'delta': 0.1, 'mean_R2_orthology': np.float64(0.23128771493724845), 'power': np.float64(0.3525)}
+{'subsamples_per_criterion': 3, 'delta': 0.12, 'mean_R2_orthology': np.float64(0.26348269888536224), 'power': np.float64(0.54)}
+{'subsamples_per_criterion': 3, 'delta': 0.15, 'mean_R2_orthology': np.float64(0.32372879530562204), 'power': np.float64(0.8475)}
+{'subsamples_per_criterion': 3, 'delta': 0.2, 'mean_R2_orthology': np.float64(0.42739776956602954), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 6, 'delta': 0, 'mean_R2_orthology': np.float64(0.06337076515032658), 'power': np.float64(0.0475)}
+{'subsamples_per_criterion': 6, 'delta': 0.02, 'mean_R2_orthology': np.float64(0.06656200512321873), 'power': np.float64(0.05)}
+{'subsamples_per_criterion': 6, 'delta': 0.04, 'mean_R2_orthology': np.float64(0.0797457444346367), 'power': np.float64(0.0775)}
+{'subsamples_per_criterion': 6, 'delta': 0.06, 'mean_R2_orthology': np.float64(0.10206606885300207), 'power': np.float64(0.18)}
+{'subsamples_per_criterion': 6, 'delta': 0.08, 'mean_R2_orthology': np.float64(0.1311035400871294), 'power': np.float64(0.4675)}
+{'subsamples_per_criterion': 6, 'delta': 0.1, 'mean_R2_orthology': np.float64(0.16673846382770685), 'power': np.float64(0.885)}
+{'subsamples_per_criterion': 6, 'delta': 0.12, 'mean_R2_orthology': np.float64(0.20528103218366658), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 6, 'delta': 0.15, 'mean_R2_orthology': np.float64(0.2665459648810309), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 6, 'delta': 0.2, 'mean_R2_orthology': np.float64(0.3709568503784355), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 10, 'delta': 0, 'mean_R2_orthology': np.float64(0.03556738311093009), 'power': np.float64(0.0475)}
+{'subsamples_per_criterion': 10, 'delta': 0.02, 'mean_R2_orthology': np.float64(0.040697921946274696), 'power': np.float64(0.045)}
+{'subsamples_per_criterion': 10, 'delta': 0.04, 'mean_R2_orthology': np.float64(0.055310970126885885), 'power': np.float64(0.1225)}
+{'subsamples_per_criterion': 10, 'delta': 0.06, 'mean_R2_orthology': np.float64(0.07734325300029271), 'power': np.float64(0.43)}
+{'subsamples_per_criterion': 10, 'delta': 0.08, 'mean_R2_orthology': np.float64(0.10666320264525268), 'power': np.float64(0.97)}
+{'subsamples_per_criterion': 10, 'delta': 0.1, 'mean_R2_orthology': np.float64(0.14127212489788515), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 10, 'delta': 0.12, 'mean_R2_orthology': np.float64(0.18010493720225207), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 10, 'delta': 0.15, 'mean_R2_orthology': np.float64(0.2445353119757131), 'power': np.float64(1.0)}
+{'subsamples_per_criterion': 10, 'delta': 0.2, 'mean_R2_orthology': np.float64(0.35362447834713007), 'power': np.float64(1.0)}

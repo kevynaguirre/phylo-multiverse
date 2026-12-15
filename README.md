@@ -21,6 +21,8 @@ The study builds a "multiverse" of phylogenomic pipelines for 23 budding yeasts 
 
 ## Repository layout
 
+> **Revision note (December 2026).** `trees/exp1_full_factorial/` and OrthoFinder run 1 in `data/orthology/` belong to the original Experiment 1, whose OrthoFinder pools (933 strict, 1,709 relaxed loci) came from an OrthoFinder run that had not completed its final stage. The revised manuscript uses only the complete OrthoFinder output (1,027 strict, 1,932 relaxed loci); its Experiment 1 trees are in `revision/trees/exp1_complete_pools/`. See `revision/README.md`.
+
 ```
 trees/
   exp1_full_factorial/
