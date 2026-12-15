@@ -1,0 +1,6 @@
+	busco-n200r0	busco-n200r1	busco-n200r2	busco-n200r3	busco-n200r4
+busco-n200r0	1.0	0.1	0.105	0.12	0.11
+busco-n200r1	0.1	1.0	0.09	0.13	0.11
+busco-n200r2	0.105	0.09	1.0	0.13	0.1
+busco-n200r3	0.12	0.13	0.13	1.0	0.1
+busco-n200r4	0.11	0.11	0.1	0.1	1.0

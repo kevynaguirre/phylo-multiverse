@@ -1,0 +1,74 @@
+        experiment              distance  n_trees  n_pos  n_neg  sum_pos  sum_neg  neg_over_pos  largest_neg_over_largest_pos
+            exp2mm                   nRF      144      5      4   0.3522  -0.0764        0.2168                        0.2009
+            exp2mm              sqrt_nRF      144      6      0   3.4149   0.0000        0.0000                        0.0000
+            exp2mm           nRF_Lingoes      144    142      0   6.2048   0.0000        0.0000                        0.0000
+            exp2mm bipartition_Euclidean      144      6      0 136.5972   0.0000        0.0000                        0.0000
+exp2mm_concat_only                   nRF      108      1      0   0.0567   0.0000        0.0000                        0.0000
+exp2mm_concat_only              sqrt_nRF      108      2      0   1.0333   0.0000        0.0000                        0.0000
+exp2mm_concat_only           nRF_Lingoes      108      1      0   0.0567   0.0000        0.0000                        0.0000
+exp2mm_concat_only bipartition_Euclidean      108      2      0  41.3333   0.0000        0.0000                        0.0000
+        experiment              distance                          term  df       SS      MS      R2        F denominator                       permutation     p
+            exp2mm                   nRF                     orthology   2   0.0036  0.0018  0.0129      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF          subsample(orthology)  15   0.1685  0.0112  0.6110      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF                      trimming   1  -0.0001 -0.0001 -0.0002      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF                        method   1  -0.0103 -0.0103 -0.0373 -39.3324    Residual  raw:['sub', 'trimming', 'model'] 1.000
+            exp2mm                   nRF                         model   1   0.0029  0.0029  0.0105  11.0768    Residual raw:['sub', 'trimming', 'method'] 0.002
+            exp2mm                   nRF                method x model   1   0.0029  0.0029  0.0104  10.9769    Residual      residual:['sub', 'trimming'] 0.005
+            exp2mm                   nRF subsample(orthology) x method  17   0.0716  0.0042  0.2595      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF  subsample(orthology) x model  17   0.0137  0.0008  0.0497      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF                      Residual  88   0.0230  0.0003  0.0835      NaN         NaN                               NaN   NaN
+            exp2mm                   nRF                         Total 143   0.2759     NaN  1.0000      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF                     orthology   2   0.0295  0.0148  0.0086      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF          subsample(orthology)  15   1.8229  0.1215  0.5338      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF                      trimming   1   0.0010  0.0010  0.0003      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF                        method   1   0.2462  0.2462  0.0721  76.3360    Residual  raw:['sub', 'trimming', 'model'] 0.001
+            exp2mm              sqrt_nRF                         model   1   0.0281  0.0281  0.0082   8.7210    Residual raw:['sub', 'trimming', 'method'] 0.001
+            exp2mm              sqrt_nRF                method x model   1   0.0282  0.0282  0.0083   8.7470    Residual      residual:['sub', 'trimming'] 0.056
+            exp2mm              sqrt_nRF subsample(orthology) x method  17   0.7912  0.0465  0.2317      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF  subsample(orthology) x model  17   0.1840  0.0108  0.0539      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF                      Residual  88   0.2838  0.0032  0.0831      NaN         NaN                               NaN   NaN
+            exp2mm              sqrt_nRF                         Total 143   3.4149     NaN  1.0000      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes                     orthology   2   0.0865  0.0432  0.0139      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes          subsample(orthology)  15   0.7905  0.0527  0.1274      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes                      trimming   1   0.0414  0.0414  0.0067      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes                        method   1   0.0312  0.0312  0.0050   0.7470    Residual  raw:['sub', 'trimming', 'model'] 1.000
+            exp2mm           nRF_Lingoes                         model   1   0.0444  0.0444  0.0071   1.0632    Residual raw:['sub', 'trimming', 'method'] 0.009
+            exp2mm           nRF_Lingoes                method x model   1   0.0443  0.0443  0.0071   1.0614    Residual      residual:['sub', 'trimming'] 0.011
+            exp2mm           nRF_Lingoes subsample(orthology) x method  17   0.7765  0.0457  0.1251      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes  subsample(orthology) x model  17   0.7185  0.0423  0.1158      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes                      Residual  88   3.6717  0.0417  0.5917      NaN         NaN                               NaN   NaN
+            exp2mm           nRF_Lingoes                         Total 143   6.2048     NaN  1.0000      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean                     orthology   2   1.1806  0.5903  0.0086      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean          subsample(orthology)  15  72.9167  4.8611  0.5338      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean                      trimming   1   0.0417  0.0417  0.0003      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean                        method   1   9.8472  9.8472  0.0721  76.3360    Residual  raw:['sub', 'trimming', 'model'] 0.001
+            exp2mm bipartition_Euclidean                         model   1   1.1250  1.1250  0.0082   8.7210    Residual raw:['sub', 'trimming', 'method'] 0.001
+            exp2mm bipartition_Euclidean                method x model   1   1.1283  1.1283  0.0083   8.7470    Residual      residual:['sub', 'trimming'] 0.051
+            exp2mm bipartition_Euclidean subsample(orthology) x method  17  31.6460  1.8615  0.2317      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean  subsample(orthology) x model  17   7.3599  0.4329  0.0539      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean                      Residual  88  11.3519  0.1290  0.0831      NaN         NaN                               NaN   NaN
+            exp2mm bipartition_Euclidean                         Total 143 136.5972     NaN  1.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only                   nRF                     orthology   2   0.0017  0.0008  0.0294      NaN         NaN                               NaN   NaN
+exp2mm_concat_only                   nRF          subsample(orthology)  15   0.0550  0.0037  0.9706      NaN         NaN                               NaN   NaN
+exp2mm_concat_only                   nRF                      trimming   1  -0.0000 -0.0000 -0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only                   nRF  model (LG, ModelFinder, C20)   2   0.0000  0.0000  0.0000 -37.8873    Residual           raw:['sub', 'trimming'] 0.321
+exp2mm_concat_only                   nRF                      Residual  87  -0.0000 -0.0000 -0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only                   nRF                         Total 107   0.0567     NaN  1.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only              sqrt_nRF                     orthology   2   0.0333  0.0167  0.0323      NaN         NaN                               NaN   NaN
+exp2mm_concat_only              sqrt_nRF          subsample(orthology)  15   1.0000  0.0667  0.9677      NaN         NaN                               NaN   NaN
+exp2mm_concat_only              sqrt_nRF                      trimming   1   0.0000  0.0000  0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only              sqrt_nRF  model (LG, ModelFinder, C20)   2  -0.0000 -0.0000 -0.0000   6.4570    Residual           raw:['sub', 'trimming'] 0.232
+exp2mm_concat_only              sqrt_nRF                      Residual  87  -0.0000 -0.0000 -0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only              sqrt_nRF                         Total 107   1.0333     NaN  1.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only           nRF_Lingoes                     orthology   2   0.0017  0.0008  0.0294      NaN         NaN                               NaN   NaN
+exp2mm_concat_only           nRF_Lingoes          subsample(orthology)  15   0.0550  0.0037  0.9706      NaN         NaN                               NaN   NaN
+exp2mm_concat_only           nRF_Lingoes                      trimming   1   0.0000  0.0000  0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only           nRF_Lingoes  model (LG, ModelFinder, C20)   2   0.0000  0.0000  0.0000   1.0956    Residual           raw:['sub', 'trimming'] 0.071
+exp2mm_concat_only           nRF_Lingoes                      Residual  87   0.0000  0.0000  0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only           nRF_Lingoes                         Total 107   0.0567     NaN  1.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only bipartition_Euclidean                     orthology   2   1.3333  0.6667  0.0323      NaN         NaN                               NaN   NaN
+exp2mm_concat_only bipartition_Euclidean          subsample(orthology)  15  40.0000  2.6667  0.9677      NaN         NaN                               NaN   NaN
+exp2mm_concat_only bipartition_Euclidean                      trimming   1   0.0000  0.0000  0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only bipartition_Euclidean  model (LG, ModelFinder, C20)   2  -0.0000 -0.0000 -0.0000  59.1492    Residual           raw:['sub', 'trimming'] 0.387
+exp2mm_concat_only bipartition_Euclidean                      Residual  87  -0.0000 -0.0000 -0.0000      NaN         NaN                               NaN   NaN
+exp2mm_concat_only bipartition_Euclidean                         Total 107  41.3333     NaN  1.0000      NaN         NaN                               NaN   NaN

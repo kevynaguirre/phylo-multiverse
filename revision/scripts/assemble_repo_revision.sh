@@ -7,7 +7,7 @@ cp_trees () { # src dest
   mkdir -p "$R/trees/$2"
   (cd "$1" && find . -type f \( -name '*.treefile' -o -name '*.tre' -o -name '*.iqtree' -o -name '*.cf.cf.tree' \) -exec cp --parents {} "$R/trees/$2/" \;)
 }
-cp_trees /home/user/exp1/results exp1_new_orthofinder_pools
+mkdir -p $R/trees/exp1_complete_pools; (cd /home/user/exp1new/results && find -L ctree astral -type f \( -name "*.treefile" -o -name "*.tre" -o -name "*.cf.cf.tree" \) -exec cp --parents {} "$R/trees/exp1_complete_pools/" \;)
 for r in r6 r7 r8 r9; do for c in busco of_strict of_relaxed; do
   for k in astral ctree; do [ -d /home/user/multiverso/results/$k/$c-$r ] && mkdir -p $R/trees/exp2_extra_subsamples/$k && cp_trees /home/user/multiverso/results/$k/$c-$r exp2_extra_subsamples/$k/$c-$r; done; done; done
 cp_trees /home/user/multiverso/results/std standard_search_and_seeds

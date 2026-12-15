@@ -1,0 +1,6 @@
+	of_relaxed-n200r0	of_relaxed-n200r1	of_relaxed-n200r2	of_relaxed-n200r3	of_relaxed-n200r4
+of_relaxed-n200r0	1.0	0.105	0.105	0.125	0.11
+of_relaxed-n200r1	0.105	1.0	0.09	0.13	0.11
+of_relaxed-n200r2	0.105	0.09	1.0	0.13	0.1
+of_relaxed-n200r3	0.125	0.13	0.13	1.0	0.1
+of_relaxed-n200r4	0.11	0.11	0.1	0.1	1.0

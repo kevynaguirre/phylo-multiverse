@@ -1,0 +1,5 @@
+experiment	distance	n_trees	n_pos	n_neg	sum_pos	sum_neg	neg_over_pos	largest_neg_over_largest_pos
+Exp1_newpools	nRF	180	6	11	0.6870630304998454	-0.21646580827762327	0.3150596068604392	0.23488359608011175
+Exp1_newpools	sqrt_nRF	180	8	0	5.023611111111109	0.0	0.0	0.0
+Exp1_newpools	nRF_Lingoes	180	178	0	11.857519057059154	0.0	0.0	0.0
+Exp1_newpools	bipartition_Euclidean	180	8	0	200.9444444444444	0.0	0.0	0.0
