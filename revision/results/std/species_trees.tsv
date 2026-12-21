@@ -1,0 +1,52 @@
+sub	analysis	n_trees	n_topologies	max_nRF_to_original	logL_range	nRF_fast_std	logL_std	logL_fast
+of_strict-r0	concat_LG_fast_10seeds	10	1.0	0.0	0.0023999998811632395			
+of_strict-r0	concat_MFP_fast_10seeds	10	1.0	0.0	0.000800000037997961			
+of_strict-r0	concat_LG_standard_s1	1				0.0	-1280833.4191	-1280833.4223
+of_strict-r0	concat_LG_standard_s2	1				0.0	-1280833.4191	-1280833.4223
+of_strict-r0	astral_MFP_std_c0	1				0.05		
+of_strict-r0	astral_MFP_std_c10	1				0.05		
+of_strict-r0	astral_MFP_std_c50	1				0.0		
+of_strict-r1	concat_LG_fast_10seeds	10	1.0	0.0	0.005099999951198697			
+of_strict-r1	concat_MFP_fast_10seeds	10	1.0	0.0	0.00139999995008111			
+of_strict-r1	astral_MFP_std_c0	1				0.0		
+of_strict-r1	astral_MFP_std_c10	1				0.0		
+of_strict-r1	astral_MFP_std_c50	1				0.0		
+of_strict-r2	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+of_strict-r2	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+of_strict-r2	astral_MFP_std_c0	1				0.0		
+of_strict-r2	astral_MFP_std_c10	1				0.0		
+of_strict-r2	astral_MFP_std_c50	1				0.0		
+of_relaxed-r0	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r0	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r0	concat_LG_standard_s1	1				0.0	-1167362.3263	-1167362.3308
+of_relaxed-r0	concat_LG_standard_s2	1				0.0	-1167362.3263	-1167362.3308
+of_relaxed-r0	astral_MFP_std_c0	1				0.05		
+of_relaxed-r0	astral_MFP_std_c10	1				0.05		
+of_relaxed-r0	astral_MFP_std_c50	1				0.05		
+of_relaxed-r1	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r1	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r1	astral_MFP_std_c0	1				0.0		
+of_relaxed-r1	astral_MFP_std_c10	1				0.0		
+of_relaxed-r1	astral_MFP_std_c50	1				0.0		
+of_relaxed-r2	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r2	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+of_relaxed-r2	astral_MFP_std_c0	1				0.05		
+of_relaxed-r2	astral_MFP_std_c10	1				0.05		
+of_relaxed-r2	astral_MFP_std_c50	1				0.0		
+busco-r0	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+busco-r0	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+busco-r0	concat_LG_standard_s1	1				0.0	-1018695.1749	-1018695.191
+busco-r0	concat_LG_standard_s2	1				0.0	-1018695.1749	-1018695.191
+busco-r0	astral_MFP_std_c0	1				0.0		
+busco-r0	astral_MFP_std_c10	1				0.0		
+busco-r0	astral_MFP_std_c50	1				0.0		
+busco-r1	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+busco-r1	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+busco-r1	astral_MFP_std_c0	1				0.0		
+busco-r1	astral_MFP_std_c10	1				0.0		
+busco-r1	astral_MFP_std_c50	1				0.0		
+busco-r2	concat_LG_fast_10seeds	10	1.0	0.0	0.0			
+busco-r2	concat_MFP_fast_10seeds	10	1.0	0.0	0.0			
+busco-r2	astral_MFP_std_c0	1				0.1		
+busco-r2	astral_MFP_std_c10	1				0.1		
+busco-r2	astral_MFP_std_c50	1				0.1		

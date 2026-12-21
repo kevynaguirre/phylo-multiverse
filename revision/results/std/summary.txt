@@ -1,0 +1,61 @@
+gene trees compared: 450
+nRF fast vs std gene trees: mean 0.167, median 0.111, identical 0.320
+dlogL std-fast: median 1.11, frac std better by >0.1: 0.638, frac fast better by >0.1: 0.000
+UFBoot: mean 75.1; mean frac branches <50: 0.167; <95: 0.712
+            nRF_fast_std  ufb_mean  ufb_lt50  ufb_lt95
+sub                                                   
+busco              0.159    74.509     0.171     0.713
+of_relaxed         0.170    74.698     0.178     0.719
+of_strict          0.171    76.049     0.152     0.704
+              sub                 analysis  n_trees  n_topologies  max_nRF_to_original  logL_range  nRF_fast_std      logL_std     logL_fast
+0    of_strict-r0   concat_LG_fast_10seeds       10           1.0                  0.0      0.0024           NaN           NaN           NaN
+1    of_strict-r0  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0008           NaN           NaN           NaN
+2    of_strict-r0    concat_LG_standard_s1        1           NaN                  NaN         NaN          0.00 -1.280833e+06 -1.280833e+06
+3    of_strict-r0    concat_LG_standard_s2        1           NaN                  NaN         NaN          0.00 -1.280833e+06 -1.280833e+06
+4    of_strict-r0        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.05           NaN           NaN
+5    of_strict-r0       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.05           NaN           NaN
+6    of_strict-r0       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+7    of_strict-r1   concat_LG_fast_10seeds       10           1.0                  0.0      0.0051           NaN           NaN           NaN
+8    of_strict-r1  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0014           NaN           NaN           NaN
+9    of_strict-r1        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.00           NaN           NaN
+10   of_strict-r1       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.00           NaN           NaN
+11   of_strict-r1       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+12   of_strict-r2   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+13   of_strict-r2  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+14   of_strict-r2        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.00           NaN           NaN
+15   of_strict-r2       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.00           NaN           NaN
+16   of_strict-r2       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+17  of_relaxed-r0   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+18  of_relaxed-r0  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+19  of_relaxed-r0    concat_LG_standard_s1        1           NaN                  NaN         NaN          0.00 -1.167362e+06 -1.167362e+06
+20  of_relaxed-r0    concat_LG_standard_s2        1           NaN                  NaN         NaN          0.00 -1.167362e+06 -1.167362e+06
+21  of_relaxed-r0        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.05           NaN           NaN
+22  of_relaxed-r0       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.05           NaN           NaN
+23  of_relaxed-r0       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.05           NaN           NaN
+24  of_relaxed-r1   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+25  of_relaxed-r1  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+26  of_relaxed-r1        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.00           NaN           NaN
+27  of_relaxed-r1       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.00           NaN           NaN
+28  of_relaxed-r1       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+29  of_relaxed-r2   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+30  of_relaxed-r2  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+31  of_relaxed-r2        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.05           NaN           NaN
+32  of_relaxed-r2       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.05           NaN           NaN
+33  of_relaxed-r2       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+34       busco-r0   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+35       busco-r0  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+36       busco-r0    concat_LG_standard_s1        1           NaN                  NaN         NaN          0.00 -1.018695e+06 -1.018695e+06
+37       busco-r0    concat_LG_standard_s2        1           NaN                  NaN         NaN          0.00 -1.018695e+06 -1.018695e+06
+38       busco-r0        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.00           NaN           NaN
+39       busco-r0       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.00           NaN           NaN
+40       busco-r0       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+41       busco-r1   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+42       busco-r1  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+43       busco-r1        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.00           NaN           NaN
+44       busco-r1       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.00           NaN           NaN
+45       busco-r1       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.00           NaN           NaN
+46       busco-r2   concat_LG_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+47       busco-r2  concat_MFP_fast_10seeds       10           1.0                  0.0      0.0000           NaN           NaN           NaN
+48       busco-r2        astral_MFP_std_c0        1           NaN                  NaN         NaN          0.10           NaN           NaN
+49       busco-r2       astral_MFP_std_c10        1           NaN                  NaN         NaN          0.10           NaN           NaN
+50       busco-r2       astral_MFP_std_c50        1           NaN                  NaN         NaN          0.10           NaN           NaN

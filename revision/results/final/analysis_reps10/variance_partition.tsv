@@ -1,0 +1,8 @@
+component	R2	test	F	p_perm	marginal_R2_inference
+orthology	0.015470261441667925	nested pseudo-F vs subsamples (whole-subsample permutation)	0.3553604978863456	0.8075	
+subsample_within_orthology	0.5877089060397274	partial, reps permuted within orth x trim x inference		0.001	
+trimming	5.751026558240008e-05	partial		0.611	
+inference	0.05205829240519476	partial		0.001	0.05205829240519508
+residual_incl_interactions	0.34470502984782747				
+orthology x inference	0.01293646392290983				
+subsample x inference (beyond orth x inf)	0.30766246003273684				

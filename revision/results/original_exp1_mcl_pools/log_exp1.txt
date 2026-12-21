@@ -1,0 +1,54 @@
+experiment              distance  n_trees  n_pos  n_neg  sum_pos  sum_neg  neg_over_pos  largest_neg_over_largest_pos
+      Exp1                   nRF      180      4      3   0.4981  -0.1018        0.2044                        0.1883
+      Exp1              sqrt_nRF      180      5      0   4.6742   0.0000        0.0000                        0.0000
+      Exp1           nRF_Lingoes      180    178      0  12.2824   0.0000        0.0000                        0.0000
+      Exp1 bipartition_Euclidean      180      5      0 186.9667   0.0000        0.0000                        0.0000
+experiment              distance                  term  df       SS      MS      R2        F denominator   permutation     p
+      Exp1                   nRF             orthology   2   0.1976  0.0988  0.4986 191.1930    Residual      raw:None 0.001
+      Exp1                   nRF               aligner   2   0.0007  0.0004  0.0019   0.7257    Residual      raw:None 0.533
+      Exp1                   nRF              trimming   3   0.0016  0.0005  0.0041   1.0483    Residual      raw:None 0.375
+      Exp1                   nRF             inference   4   0.1205  0.0301  0.3041  58.3148    Residual      raw:None 0.001
+      Exp1                   nRF   orthology x aligner   4   0.0068  0.0017  0.0172   3.3062    Residual residual:None 0.012
+      Exp1                   nRF  orthology x trimming   6   0.0057  0.0009  0.0144   1.8381    Residual residual:None 0.095
+      Exp1                   nRF orthology x inference   8  -0.0101 -0.0013 -0.0254  -2.4336    Residual residual:None 1.000
+      Exp1                   nRF    aligner x trimming   6  -0.0007 -0.0001 -0.0019  -0.2405    Residual residual:None 0.992
+      Exp1                   nRF   aligner x inference   8   0.0070  0.0009  0.0177   1.7003    Residual residual:None 0.100
+      Exp1                   nRF  trimming x inference  12   0.0030  0.0002  0.0075   0.4803    Residual residual:None 0.926
+      Exp1                   nRF              Residual 124   0.0641  0.0005  0.1617      NaN         NaN           NaN   NaN
+      Exp1                   nRF                 Total 179   0.3963     NaN  1.0000      NaN         NaN           NaN   NaN
+      Exp1              sqrt_nRF             orthology   2   1.9133  0.9567  0.4093 134.9803    Residual      raw:None 0.001
+      Exp1              sqrt_nRF               aligner   2   0.0400  0.0200  0.0086   2.8219    Residual      raw:None 0.020
+      Exp1              sqrt_nRF              trimming   3   0.0253  0.0084  0.0054   1.1889    Residual      raw:None 0.303
+      Exp1              sqrt_nRF             inference   4   1.1644  0.2911  0.2491  41.0741    Residual      raw:None 0.001
+      Exp1              sqrt_nRF   orthology x aligner   4   0.1083  0.0271  0.0232   3.8213    Residual residual:None 0.001
+      Exp1              sqrt_nRF  orthology x trimming   6   0.0898  0.0150  0.0192   2.1127    Residual residual:None 0.010
+      Exp1              sqrt_nRF orthology x inference   8   0.2479  0.0310  0.0530   4.3728    Residual residual:None 0.001
+      Exp1              sqrt_nRF    aligner x trimming   6   0.0461  0.0077  0.0099   1.0851    Residual residual:None 0.327
+      Exp1              sqrt_nRF   aligner x inference   8   0.1232  0.0154  0.0264   2.1731    Residual residual:None 0.003
+      Exp1              sqrt_nRF  trimming x inference  12   0.0368  0.0031  0.0079   0.4326    Residual residual:None 1.000
+      Exp1              sqrt_nRF              Residual 124   0.8788  0.0071  0.1880      NaN         NaN           NaN   NaN
+      Exp1              sqrt_nRF                 Total 179   4.6742     NaN  1.0000      NaN         NaN           NaN   NaN
+      Exp1           nRF_Lingoes             orthology   2   0.3304  0.1652  0.0269   2.4686    Residual      raw:None 0.001
+      Exp1           nRF_Lingoes               aligner   2   0.1336  0.0668  0.0109   0.9979    Residual      raw:None 0.432
+      Exp1           nRF_Lingoes              trimming   3   0.2008  0.0669  0.0164   1.0004    Residual      raw:None 0.409
+      Exp1           nRF_Lingoes             inference   4   0.3861  0.0965  0.0314   1.4425    Residual      raw:None 0.001
+      Exp1           nRF_Lingoes   orthology x aligner   4   0.2724  0.0681  0.0222   1.0178    Residual residual:None 0.314
+      Exp1           nRF_Lingoes  orthology x trimming   6   0.4041  0.0673  0.0329   1.0064    Residual residual:None 0.386
+      Exp1           nRF_Lingoes orthology x inference   8   0.5212  0.0651  0.0424   0.9735    Residual residual:None 0.886
+      Exp1           nRF_Lingoes    aligner x trimming   6   0.3977  0.0663  0.0324   0.9904    Residual residual:None 0.627
+      Exp1           nRF_Lingoes   aligner x inference   8   0.5384  0.0673  0.0438   1.0056    Residual residual:None 0.425
+      Exp1           nRF_Lingoes  trimming x inference  12   0.7997  0.0666  0.0651   0.9958    Residual residual:None 0.591
+      Exp1           nRF_Lingoes              Residual 124   8.2980  0.0669  0.6756      NaN         NaN           NaN   NaN
+      Exp1           nRF_Lingoes                 Total 179  12.2824     NaN  1.0000      NaN         NaN           NaN   NaN
+      Exp1 bipartition_Euclidean             orthology   2  76.5333 38.2667  0.4093 134.9803    Residual      raw:None 0.001
+      Exp1 bipartition_Euclidean               aligner   2   1.6000  0.8000  0.0086   2.8219    Residual      raw:None 0.022
+      Exp1 bipartition_Euclidean              trimming   3   1.0111  0.3370  0.0054   1.1889    Residual      raw:None 0.257
+      Exp1 bipartition_Euclidean             inference   4  46.5778 11.6444  0.2491  41.0741    Residual      raw:None 0.001
+      Exp1 bipartition_Euclidean   orthology x aligner   4   4.3333  1.0833  0.0232   3.8213    Residual residual:None 0.001
+      Exp1 bipartition_Euclidean  orthology x trimming   6   3.5936  0.5989  0.0192   2.1127    Residual residual:None 0.010
+      Exp1 bipartition_Euclidean orthology x inference   8   9.9175  1.2397  0.0530   4.3728    Residual residual:None 0.001
+      Exp1 bipartition_Euclidean    aligner x trimming   6   1.8458  0.3076  0.0099   1.0851    Residual residual:None 0.329
+      Exp1 bipartition_Euclidean   aligner x inference   8   4.9286  0.6161  0.0264   2.1731    Residual residual:None 0.002
+      Exp1 bipartition_Euclidean  trimming x inference  12   1.4718  0.1227  0.0079   0.4326    Residual residual:None 0.999
+      Exp1 bipartition_Euclidean              Residual 124  35.1538  0.2835  0.1880      NaN         NaN           NaN   NaN
+      Exp1 bipartition_Euclidean                 Total 179 186.9667     NaN  1.0000      NaN         NaN           NaN   NaN

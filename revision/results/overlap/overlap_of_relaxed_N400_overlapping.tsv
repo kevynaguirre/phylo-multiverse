@@ -1,0 +1,6 @@
+	of_relaxed-n400r0	of_relaxed-n400r1	of_relaxed-n400r2	of_relaxed-n400r3	of_relaxed-n400r4
+of_relaxed-n400r0	1.0	0.2225	0.185	0.1975	0.2125
+of_relaxed-n400r1	0.2225	1.0	0.1925	0.225	0.22
+of_relaxed-n400r2	0.185	0.1925	1.0	0.2	0.2175
+of_relaxed-n400r3	0.1975	0.225	0.2	1.0	0.215
+of_relaxed-n400r4	0.2125	0.22	0.2175	0.215	1.0

@@ -1,0 +1,114 @@
+experiment              distance  n_trees  n_pos  n_neg  sum_pos  sum_neg  neg_over_pos  largest_neg_over_largest_pos
+  Exp3_N50                   nRF       60      3      3   0.1361  -0.0276        0.2030                        0.2173
+  Exp3_N50              sqrt_nRF       60      4      0   1.3967   0.0000        0.0000                        0.0000
+  Exp3_N50           nRF_Lingoes       60     58      0   1.0731   0.0000        0.0000                        0.0000
+  Exp3_N50 bipartition_Euclidean       60      4      0  55.8667   0.0000        0.0000                        0.0000
+ Exp3_N100                   nRF       60      2      1   0.0829  -0.0185        0.2238                        0.3380
+ Exp3_N100              sqrt_nRF       60      2      0   0.9583   0.0000        0.0000                        0.0000
+ Exp3_N100           nRF_Lingoes       60     58      0   1.1584   0.0000        0.0000                        0.0000
+ Exp3_N100 bipartition_Euclidean       60      2      0  38.3333   0.0000        0.0000                        0.0000
+ Exp3_N200                   nRF       60      1      0   0.0400   0.0000        0.0000                        0.0000
+ Exp3_N200              sqrt_nRF       60      2      0   0.6933   0.0000        0.0000                        0.0000
+ Exp3_N200           nRF_Lingoes       60      1      0   0.0400   0.0000        0.0000                        0.0000
+ Exp3_N200 bipartition_Euclidean       60      2      0  27.7333   0.0000        0.0000                        0.0000
+ Exp3_N400                   nRF       60      1      0   0.0275   0.0000        0.0000                        0.0000
+ Exp3_N400              sqrt_nRF       60      2      0   0.4658   0.0000        0.0000                        0.0000
+ Exp3_N400           nRF_Lingoes       60      1      0   0.0275   0.0000        0.0000                        0.0000
+ Exp3_N400 bipartition_Euclidean       60      2      0  18.6333   0.0000        0.0000                        0.0000
+experiment              distance                  term  df      SS      MS      R2       F          denominator                         permutation     p
+  Exp3_N50                   nRF             orthology   2  0.0010  0.0005  0.0092  0.0906 subsample(orthology)          units:('sub', 'orthology') 0.968
+  Exp3_N50                   nRF  subsample(orthology)  12  0.0663  0.0055  0.6106  4.8786             Residual      raw:['orthology', 'inference'] 0.001
+  Exp3_N50                   nRF             inference   3 -0.0032 -0.0011 -0.0292 -0.9328             Residual                         raw:['sub'] 1.000
+  Exp3_N50                   nRF orthology x inference   6  0.0037  0.0006  0.0339  0.5416             Residual residual:['orthology', 'inference'] 1.000
+  Exp3_N50                   nRF              Residual  36  0.0407  0.0011  0.3755     NaN                  NaN                                 NaN   NaN
+  Exp3_N50                   nRF                 Total  59  0.1085     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+  Exp3_N50              sqrt_nRF             orthology   2  0.0417  0.0208  0.0298  0.3546 subsample(orthology)          units:('sub', 'orthology') 0.898
+  Exp3_N50              sqrt_nRF  subsample(orthology)  12  0.7050  0.0587  0.5048  4.4583             Residual      raw:['orthology', 'inference'] 0.001
+  Exp3_N50              sqrt_nRF             inference   3  0.1433  0.0478  0.1026  3.6256             Residual                         raw:['sub'] 0.001
+  Exp3_N50              sqrt_nRF orthology x inference   6  0.0323  0.0054  0.0231  0.4081             Residual residual:['orthology', 'inference'] 1.000
+  Exp3_N50              sqrt_nRF              Residual  36  0.4744  0.0132  0.3397     NaN                  NaN                                 NaN   NaN
+  Exp3_N50              sqrt_nRF                 Total  59  1.3967     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+  Exp3_N50           nRF_Lingoes             orthology   2  0.0337  0.0168  0.0314  0.7704 subsample(orthology)          units:('sub', 'orthology') 0.971
+  Exp3_N50           nRF_Lingoes  subsample(orthology)  12  0.2624  0.0219  0.2446  1.2511             Residual      raw:['orthology', 'inference'] 0.001
+  Exp3_N50           nRF_Lingoes             inference   3  0.0459  0.0153  0.0428  0.8749             Residual                         raw:['sub'] 1.000
+  Exp3_N50           nRF_Lingoes orthology x inference   6  0.1018  0.0170  0.0948  0.9702             Residual residual:['orthology', 'inference'] 1.000
+  Exp3_N50           nRF_Lingoes              Residual  36  0.6293  0.0175  0.5865     NaN                  NaN                                 NaN   NaN
+  Exp3_N50           nRF_Lingoes                 Total  59  1.0731     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+  Exp3_N50 bipartition_Euclidean             orthology   2  1.6667  0.8333  0.0298  0.3546 subsample(orthology)          units:('sub', 'orthology') 0.920
+  Exp3_N50 bipartition_Euclidean  subsample(orthology)  12 28.2000  2.3500  0.5048  4.4583             Residual      raw:['orthology', 'inference'] 0.001
+  Exp3_N50 bipartition_Euclidean             inference   3  5.7333  1.9111  0.1026  3.6256             Residual                         raw:['sub'] 0.001
+  Exp3_N50 bipartition_Euclidean orthology x inference   6  1.2907  0.2151  0.0231  0.4081             Residual residual:['orthology', 'inference'] 1.000
+  Exp3_N50 bipartition_Euclidean              Residual  36 18.9760  0.5271  0.3397     NaN                  NaN                                 NaN   NaN
+  Exp3_N50 bipartition_Euclidean                 Total  59 55.8667     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N100                   nRF             orthology   2  0.0036  0.0018  0.0557  0.8350 subsample(orthology)          units:('sub', 'orthology') 0.587
+ Exp3_N100                   nRF  subsample(orthology)  12  0.0257  0.0021  0.4003  5.0697             Residual      raw:['orthology', 'inference'] 0.001
+ Exp3_N100                   nRF             inference   3  0.0147  0.0049  0.2280 11.5503             Residual                         raw:['sub'] 0.001
+ Exp3_N100                   nRF orthology x inference   6  0.0051  0.0008  0.0792  2.0064             Residual residual:['orthology', 'inference'] 0.954
+ Exp3_N100                   nRF              Residual  36  0.0152  0.0004  0.2369     NaN                  NaN                                 NaN   NaN
+ Exp3_N100                   nRF                 Total  59  0.0643     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N100              sqrt_nRF             orthology   2  0.0383  0.0192  0.0400  0.7188 subsample(orthology)          units:('sub', 'orthology') 0.640
+ Exp3_N100              sqrt_nRF  subsample(orthology)  12  0.3200  0.0267  0.3339  3.1961             Residual      raw:['orthology', 'inference'] 0.001
+ Exp3_N100              sqrt_nRF             inference   3  0.2317  0.0772  0.2417  9.2553             Residual                         raw:['sub'] 0.001
+ Exp3_N100              sqrt_nRF orthology x inference   6  0.0680  0.0113  0.0709  1.3576             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N100              sqrt_nRF              Residual  36  0.3004  0.0083  0.3134     NaN                  NaN                                 NaN   NaN
+ Exp3_N100              sqrt_nRF                 Total  59  0.9583     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N100           nRF_Lingoes             orthology   2  0.0407  0.0203  0.0351  0.9829 subsample(orthology)          units:('sub', 'orthology') 0.596
+ Exp3_N100           nRF_Lingoes  subsample(orthology)  12  0.2483  0.0207  0.2143  1.0908             Residual      raw:['orthology', 'inference'] 0.001
+ Exp3_N100           nRF_Lingoes             inference   3  0.0703  0.0234  0.0607  1.2354             Residual                         raw:['sub'] 0.001
+ Exp3_N100           nRF_Lingoes orthology x inference   6  0.1163  0.0194  0.1004  1.0223             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N100           nRF_Lingoes              Residual  36  0.6828  0.0190  0.5894     NaN                  NaN                                 NaN   NaN
+ Exp3_N100           nRF_Lingoes                 Total  59  1.1584     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N100 bipartition_Euclidean             orthology   2  1.5333  0.7667  0.0400  0.7188 subsample(orthology)          units:('sub', 'orthology') 0.658
+ Exp3_N100 bipartition_Euclidean  subsample(orthology)  12 12.8000  1.0667  0.3339  3.1961             Residual      raw:['orthology', 'inference'] 0.001
+ Exp3_N100 bipartition_Euclidean             inference   3  9.2667  3.0889  0.2417  9.2553             Residual                         raw:['sub'] 0.001
+ Exp3_N100 bipartition_Euclidean orthology x inference   6  2.7186  0.4531  0.0709  1.3576             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N100 bipartition_Euclidean              Residual  36 12.0148  0.3337  0.3134     NaN                  NaN                                 NaN   NaN
+ Exp3_N100 bipartition_Euclidean                 Total  59 38.3333     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N200                   nRF             orthology   2  0.0018  0.0009  0.0438  0.6176 subsample(orthology)          units:('sub', 'orthology') 0.660
+ Exp3_N200                   nRF  subsample(orthology)  12  0.0170  0.0014  0.4250  2.6827             Residual      raw:['orthology', 'inference'] 0.011
+ Exp3_N200                   nRF             inference   3  0.0007  0.0002  0.0167  0.4208             Residual                         raw:['sub'] 0.776
+ Exp3_N200                   nRF orthology x inference   6  0.0016  0.0003  0.0393  0.4964             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N200                   nRF              Residual  36  0.0190  0.0005  0.4753     NaN                  NaN                                 NaN   NaN
+ Exp3_N200                   nRF                 Total  59  0.0400     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N200              sqrt_nRF             orthology   2  0.0333  0.0167  0.0481  0.7692 subsample(orthology)          units:('sub', 'orthology') 0.651
+ Exp3_N200              sqrt_nRF  subsample(orthology)  12  0.2600  0.0217  0.3750  2.5997             Residual      raw:['orthology', 'inference'] 0.006
+ Exp3_N200              sqrt_nRF             inference   3  0.0667  0.0222  0.0962  2.6663             Residual                         raw:['sub'] 0.017
+ Exp3_N200              sqrt_nRF orthology x inference   6  0.0333  0.0055  0.0480  0.6659             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N200              sqrt_nRF              Residual  36  0.3000  0.0083  0.4327     NaN                  NaN                                 NaN   NaN
+ Exp3_N200              sqrt_nRF                 Total  59  0.6933     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N200           nRF_Lingoes             orthology   2  0.0018  0.0009  0.0437  0.6176 subsample(orthology)          units:('sub', 'orthology') 0.681
+ Exp3_N200           nRF_Lingoes  subsample(orthology)  12  0.0170  0.0014  0.4250  2.6827             Residual      raw:['orthology', 'inference'] 0.018
+ Exp3_N200           nRF_Lingoes             inference   3  0.0007  0.0002  0.0167  0.4208             Residual                         raw:['sub'] 0.765
+ Exp3_N200           nRF_Lingoes orthology x inference   6  0.0016  0.0003  0.0393  0.4964             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N200           nRF_Lingoes              Residual  36  0.0190  0.0005  0.4753     NaN                  NaN                                 NaN   NaN
+ Exp3_N200           nRF_Lingoes                 Total  59  0.0400     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N200 bipartition_Euclidean             orthology   2  1.3333  0.6667  0.0481  0.7692 subsample(orthology)          units:('sub', 'orthology') 0.676
+ Exp3_N200 bipartition_Euclidean  subsample(orthology)  12 10.4000  0.8667  0.3750  2.5997             Residual      raw:['orthology', 'inference'] 0.007
+ Exp3_N200 bipartition_Euclidean             inference   3  2.6667  0.8889  0.0962  2.6663             Residual                         raw:['sub'] 0.014
+ Exp3_N200 bipartition_Euclidean orthology x inference   6  1.3319  0.2220  0.0480  0.6659             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N200 bipartition_Euclidean              Residual  36 12.0014  0.3334  0.4327     NaN                  NaN                                 NaN   NaN
+ Exp3_N200 bipartition_Euclidean                 Total  59 27.7333     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N400                   nRF             orthology   2  0.0056  0.0028  0.2033  6.7000 subsample(orthology)          units:('sub', 'orthology') 0.048
+ Exp3_N400                   nRF  subsample(orthology)  12  0.0050  0.0004  0.1821  2.4904             Residual      raw:['orthology', 'inference'] 0.038
+ Exp3_N400                   nRF             inference   3  0.0051  0.0017  0.1866 10.2106             Residual                         raw:['sub'] 0.001
+ Exp3_N400                   nRF orthology x inference   6  0.0057  0.0010  0.2086  5.7049             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N400                   nRF              Residual  36  0.0060  0.0002  0.2194     NaN                  NaN                                 NaN   NaN
+ Exp3_N400                   nRF                 Total  59  0.0275     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N400              sqrt_nRF             orthology   2  0.0883  0.0442  0.1896  5.8889 subsample(orthology)          units:('sub', 'orthology') 0.048
+ Exp3_N400              sqrt_nRF  subsample(orthology)  12  0.0900  0.0075  0.1932  2.4447             Residual      raw:['orthology', 'inference'] 0.041
+ Exp3_N400              sqrt_nRF             inference   3  0.0858  0.0286  0.1843  9.3260             Residual                         raw:['sub'] 0.003
+ Exp3_N400              sqrt_nRF orthology x inference   6  0.0912  0.0152  0.1958  4.9558             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N400              sqrt_nRF              Residual  36  0.1104  0.0031  0.2371     NaN                  NaN                                 NaN   NaN
+ Exp3_N400              sqrt_nRF                 Total  59  0.4658     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N400           nRF_Lingoes             orthology   2  0.0056  0.0028  0.2033  6.7000 subsample(orthology)          units:('sub', 'orthology') 0.042
+ Exp3_N400           nRF_Lingoes  subsample(orthology)  12  0.0050  0.0004  0.1821  2.4904             Residual      raw:['orthology', 'inference'] 0.039
+ Exp3_N400           nRF_Lingoes             inference   3  0.0051  0.0017  0.1866 10.2106             Residual                         raw:['sub'] 0.001
+ Exp3_N400           nRF_Lingoes orthology x inference   6  0.0057  0.0010  0.2086  5.7049             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N400           nRF_Lingoes              Residual  36  0.0060  0.0002  0.2194     NaN                  NaN                                 NaN   NaN
+ Exp3_N400           nRF_Lingoes                 Total  59  0.0275     NaN  1.0000     NaN                  NaN                                 NaN   NaN
+ Exp3_N400 bipartition_Euclidean             orthology   2  3.5333  1.7667  0.1896  5.8889 subsample(orthology)          units:('sub', 'orthology') 0.063
+ Exp3_N400 bipartition_Euclidean  subsample(orthology)  12  3.6000  0.3000  0.1932  2.4447             Residual      raw:['orthology', 'inference'] 0.038
+ Exp3_N400 bipartition_Euclidean             inference   3  3.4333  1.1444  0.1843  9.3260             Residual                         raw:['sub'] 0.001
+ Exp3_N400 bipartition_Euclidean orthology x inference   6  3.6489  0.6082  0.1958  4.9558             Residual residual:['orthology', 'inference'] 1.000
+ Exp3_N400 bipartition_Euclidean              Residual  36  4.4178  0.1227  0.2371     NaN                  NaN                                 NaN   NaN
+ Exp3_N400 bipartition_Euclidean                 Total  59 18.6333     NaN  1.0000     NaN                  NaN                                 NaN   NaN

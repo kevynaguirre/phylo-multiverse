@@ -1,0 +1,66 @@
+        experiment              distance  n_trees  n_pos  n_neg  sum_pos  sum_neg  neg_over_pos  largest_neg_over_largest_pos
+            exp1mm                   nRF      144      4      3   0.4397  -0.0908        0.2066                        0.1839
+            exp1mm              sqrt_nRF      144      5      0   3.9844   0.0000        0.0000                        0.0000
+            exp1mm           nRF_Lingoes      144    142      0   8.4200   0.0000        0.0000                        0.0000
+            exp1mm bipartition_Euclidean      144      5      0 159.3750   0.0000        0.0000                        0.0000
+exp1mm_concat_only                   nRF      108      2      1   0.1040  -0.0110        0.1062                        0.1263
+exp1mm_concat_only              sqrt_nRF      108      3      0   1.5815   0.0000        0.0000                        0.0000
+exp1mm_concat_only           nRF_Lingoes      108    106      0   1.2747   0.0000        0.0000                        0.0000
+exp1mm_concat_only bipartition_Euclidean      108      3      0  63.2593   0.0000        0.0000                        0.0000
+        experiment              distance                         term  df       SS      MS     R2        F denominator                                        permutation     p
+            exp1mm                   nRF                    orthology   2   0.1724  0.0862 0.4941      NaN         NaN                                                NaN   NaN
+            exp1mm                   nRF                      aligner   2   0.0016  0.0008 0.0045      NaN         NaN                                                NaN   NaN
+            exp1mm                   nRF                     trimming   3   0.0017  0.0006 0.0048      NaN         NaN                                                NaN   NaN
+            exp1mm                   nRF                       method   1   0.0987  0.0987 0.2828 182.0860    Residual  raw:['orthology', 'aligner', 'trimming', 'model'] 0.001
+            exp1mm                   nRF                        model   1   0.0021  0.0021 0.0061   3.9410    Residual raw:['orthology', 'aligner', 'trimming', 'method'] 0.008
+            exp1mm                   nRF               method x model   1   0.0004  0.0004 0.0011   0.7369    Residual      residual:['orthology', 'aligner', 'trimming'] 0.431
+            exp1mm                   nRF                     Residual 133   0.0721  0.0005 0.2065      NaN         NaN                                                NaN   NaN
+            exp1mm                   nRF                        Total 143   0.3489     NaN 1.0000      NaN         NaN                                                NaN   NaN
+            exp1mm              sqrt_nRF                    orthology   2   1.5458  0.7729 0.3880      NaN         NaN                                                NaN   NaN
+            exp1mm              sqrt_nRF                      aligner   2   0.0458  0.0229 0.0115      NaN         NaN                                                NaN   NaN
+            exp1mm              sqrt_nRF                     trimming   3   0.0233  0.0078 0.0058      NaN         NaN                                                NaN   NaN
+            exp1mm              sqrt_nRF                       method   1   0.9448  0.9448 0.2371  89.7330    Residual  raw:['orthology', 'aligner', 'trimming', 'model'] 0.001
+            exp1mm              sqrt_nRF                        model   1   0.0184  0.0184 0.0046   1.7478    Residual raw:['orthology', 'aligner', 'trimming', 'method'] 0.016
+            exp1mm              sqrt_nRF               method x model   1   0.0059  0.0059 0.0015   0.5606    Residual      residual:['orthology', 'aligner', 'trimming'] 0.570
+            exp1mm              sqrt_nRF                     Residual 133   1.4003  0.0105 0.3515      NaN         NaN                                                NaN   NaN
+            exp1mm              sqrt_nRF                        Total 143   3.9844     NaN 1.0000      NaN         NaN                                                NaN   NaN
+            exp1mm           nRF_Lingoes                    orthology   2   0.2853  0.1426 0.0339      NaN         NaN                                                NaN   NaN
+            exp1mm           nRF_Lingoes                      aligner   2   0.1144  0.0572 0.0136      NaN         NaN                                                NaN   NaN
+            exp1mm           nRF_Lingoes                     trimming   3   0.1710  0.0570 0.0203      NaN         NaN                                                NaN   NaN
+            exp1mm           nRF_Lingoes                       method   1   0.1551  0.1551 0.0184   2.7219    Residual  raw:['orthology', 'aligner', 'trimming', 'model'] 0.001
+            exp1mm           nRF_Lingoes                        model   1   0.0586  0.0586 0.0070   1.0280    Residual raw:['orthology', 'aligner', 'trimming', 'method'] 0.010
+            exp1mm           nRF_Lingoes               method x model   1   0.0568  0.0568 0.0068   0.9975    Residual      residual:['orthology', 'aligner', 'trimming'] 0.479
+            exp1mm           nRF_Lingoes                     Residual 133   7.5787  0.0570 0.9001      NaN         NaN                                                NaN   NaN
+            exp1mm           nRF_Lingoes                        Total 143   8.4200     NaN 1.0000      NaN         NaN                                                NaN   NaN
+            exp1mm bipartition_Euclidean                    orthology   2  61.8333 30.9167 0.3880      NaN         NaN                                                NaN   NaN
+            exp1mm bipartition_Euclidean                      aligner   2   1.8333  0.9167 0.0115      NaN         NaN                                                NaN   NaN
+            exp1mm bipartition_Euclidean                     trimming   3   0.9306  0.3102 0.0058      NaN         NaN                                                NaN   NaN
+            exp1mm bipartition_Euclidean                       method   1  37.7917 37.7917 0.2371  89.7330    Residual  raw:['orthology', 'aligner', 'trimming', 'model'] 0.001
+            exp1mm bipartition_Euclidean                        model   1   0.7361  0.7361 0.0046   1.7478    Residual raw:['orthology', 'aligner', 'trimming', 'method'] 0.011
+            exp1mm bipartition_Euclidean               method x model   1   0.2361  0.2361 0.0015   0.5606    Residual      residual:['orthology', 'aligner', 'trimming'] 0.574
+            exp1mm bipartition_Euclidean                     Residual 133  56.0139  0.4212 0.3515      NaN         NaN                                                NaN   NaN
+            exp1mm bipartition_Euclidean                        Total 143 159.3750     NaN 1.0000      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only                   nRF                    orthology   2   0.0757  0.0379 0.8147      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only                   nRF                      aligner   2   0.0007  0.0004 0.0080      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only                   nRF                     trimming   3   0.0004  0.0001 0.0040      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only                   nRF model (LG, ModelFinder, C20)   2   0.0002  0.0001 0.0020   0.5698    Residual           raw:['orthology', 'aligner', 'trimming'] 0.315
+exp1mm_concat_only                   nRF                     Residual  98   0.0159  0.0002 0.1713      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only                   nRF                        Total 107   0.0930     NaN 1.0000      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only              sqrt_nRF                    orthology   2   1.2370  0.6185 0.7822      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only              sqrt_nRF                      aligner   2   0.0370  0.0185 0.0234      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only              sqrt_nRF                     trimming   3   0.0185  0.0062 0.0117      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only              sqrt_nRF model (LG, ModelFinder, C20)   2   0.0037  0.0019 0.0023   0.6364    Residual           raw:['orthology', 'aligner', 'trimming'] 0.344
+exp1mm_concat_only              sqrt_nRF                     Residual  98   0.2852  0.0029 0.1803      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only              sqrt_nRF                        Total 107   1.5815     NaN 1.0000      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only           nRF_Lingoes                    orthology   2   0.0978  0.0489 0.0767      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only           nRF_Lingoes                      aligner   2   0.0228  0.0114 0.0179      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only           nRF_Lingoes                     trimming   3   0.0335  0.0112 0.0263      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only           nRF_Lingoes model (LG, ModelFinder, C20)   2   0.0223  0.0111 0.0175   0.9938    Residual           raw:['orthology', 'aligner', 'trimming'] 0.346
+exp1mm_concat_only           nRF_Lingoes                     Residual  98   1.0983  0.0112 0.8616      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only           nRF_Lingoes                        Total 107   1.2747     NaN 1.0000      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only bipartition_Euclidean                    orthology   2  49.4815 24.7407 0.7822      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only bipartition_Euclidean                      aligner   2   1.4815  0.7407 0.0234      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only bipartition_Euclidean                     trimming   3   0.7407  0.2469 0.0117      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only bipartition_Euclidean model (LG, ModelFinder, C20)   2   0.1481  0.0741 0.0023   0.6364    Residual           raw:['orthology', 'aligner', 'trimming'] 0.341
+exp1mm_concat_only bipartition_Euclidean                     Residual  98  11.4074  0.1164 0.1803      NaN         NaN                                                NaN   NaN
+exp1mm_concat_only bipartition_Euclidean                        Total 107  63.2593     NaN 1.0000      NaN         NaN                                                NaN   NaN

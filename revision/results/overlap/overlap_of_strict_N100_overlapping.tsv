@@ -1,0 +1,6 @@
+	of_strict-n100r0	of_strict-n100r1	of_strict-n100r2	of_strict-n100r3	of_strict-n100r4
+of_strict-n100r0	1.0	0.11	0.1	0.11	0.12
+of_strict-n100r1	0.11	1.0	0.11	0.07	0.07
+of_strict-n100r2	0.1	0.11	1.0	0.08	0.09
+of_strict-n100r3	0.11	0.07	0.08	1.0	0.11
+of_strict-n100r4	0.12	0.07	0.09	0.11	1.0

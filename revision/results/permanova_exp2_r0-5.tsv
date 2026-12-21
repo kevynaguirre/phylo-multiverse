@@ -1,0 +1,33 @@
+experiment	distance	term	df	SS	MS	R2	F	denominator	permutation	p
+Exp2_r0-5	nRF	orthology	2	0.002513888888888861	0.0012569444444444306	0.00858918995871485	0.10825358851674527	subsample(orthology)	units:('sub', 'orthology')	0.949
+Exp2_r0-5	nRF	subsample(orthology)	15	0.17416666666666658	0.011611111111111105	0.5950742656479854	103.2427177276422	Residual	raw:['orthology', 'trimming', 'inference']	0.001
+Exp2_r0-5	nRF	trimming	1	-4.166666666666479e-05	-4.166666666666479e-05	-0.00014236226450908108	-0.37048822151066124	Residual	raw:['sub', 'inference']	0.882
+Exp2_r0-5	nRF	inference	4	-0.006555555555555554	-0.0016388888888888885	-0.022398329616096425	-0.9914672156149031	subsample(orthology) x inference	raw:['sub', 'trimming']	0.999
+Exp2_r0-5	nRF	orthology x inference	8	0.013408295592748714	0.0016760369490935892	0.04581204777098218	1.0139404192996384	subsample(orthology) x inference	residual:['orthology', 'trimming', 'inference']	1.0
+Exp2_r0-5	nRF	subsample(orthology) x inference	60	0.09917961157429443	0.0016529935262382404	0.3388664183243582	14.697951160912076	Residual	residual:['trimming']	0.001
+Exp2_r0-5	nRF	Residual	89	0.010009315055179033	0.0001124642141031352	0.034198770178564535				
+Exp2_r0-5	nRF	Total	179	0.2926805555555555		1.0				
+Exp2_r0-5	sqrt_nRF	orthology	2	0.02694444444444399	0.013472222222221995	0.007074611625701875	0.10045567522783597	subsample(orthology)	units:('sub', 'orthology')	0.996
+Exp2_r0-5	sqrt_nRF	subsample(orthology)	15	2.011666666666666	0.13411111111111104	0.5281890452921012	80.02076689651742	Residual	raw:['orthology', 'trimming', 'inference']	0.001
+Exp2_r0-5	sqrt_nRF	trimming	1	0.000833333333333289	0.000833333333333289	0.0002188024214134521	0.49722928891785334	Residual	raw:['sub', 'inference']	0.893
+Exp2_r0-5	sqrt_nRF	inference	4	0.35166666666666707	0.08791666666666677	0.0923346218364818	4.571091360197628	subsample(orthology) x inference	raw:['sub', 'trimming']	0.001
+Exp2_r0-5	sqrt_nRF	orthology x inference	8	0.11434873461539237	0.014293591826924046	0.03002373602329609	0.7431732410188876	subsample(orthology) x inference	residual:['orthology', 'trimming', 'inference']	1.0
+Exp2_r0-5	sqrt_nRF	subsample(orthology) x inference	60	1.153991374123825	0.019233189568730418	0.3029953283382519	11.47596620745913	Residual	residual:['trimming']	0.001
+Exp2_r0-5	sqrt_nRF	Residual	89	0.14915989126078152	0.0016759538343908036	0.039163854462753535				
+Exp2_r0-5	sqrt_nRF	Total	179	3.8086111111111096		1.0				
+Exp2_r0-5	nRF_Lingoes	orthology	2	0.09847205168895479	0.049236025844477393	0.011088026114597974	0.8262437788780376	subsample(orthology)	units:('sub', 'orthology')	0.943
+Exp2_r0-5	nRF_Lingoes	subsample(orthology)	15	0.8938528876671608	0.05959019251114405	0.10064849864577334	1.2391007145291266	Residual	raw:['orthology', 'trimming', 'inference']	0.001
+Exp2_r0-5	nRF_Lingoes	trimming	1	0.047937414733366226	0.047937414733366226	0.005397788482247072	0.99679632412137	Residual	raw:['sub', 'inference']	0.841
+Exp2_r0-5	nRF_Lingoes	inference	4	0.1853607700445763	0.046340192511144074	0.02087176029771689	0.9336636210595526	subsample(orthology) x inference	raw:['sub', 'trimming']	1.0
+Exp2_r0-5	nRF_Lingoes	orthology x inference	8	0.3972123661342515	0.049651545766781435	0.04472640727188022	1.0003808680913213	subsample(orthology) x inference	residual:['orthology', 'trimming', 'inference']	1.0
+Exp2_r0-5	nRF_Lingoes	subsample(orthology) x inference	60	2.977958536623009	0.049632642277050144	0.3353203417205694	1.0320463807523395	Residual	residual:['trimming']	0.001
+Exp2_r0-5	nRF_Lingoes	Residual	89	4.280142099270135	0.04809148426146219	0.48194717746721494				
+Exp2_r0-5	nRF_Lingoes	Total	179	8.880936126161455		1.0				
+Exp2_r0-5	bipartition_Euclidean	orthology	2	1.0777777777777633	0.5388888888888816	0.007074611625701893	0.10045567522783623	subsample(orthology)	units:('sub', 'orthology')	0.997
+Exp2_r0-5	bipartition_Euclidean	subsample(orthology)	15	80.4666666666667	5.364444444444446	0.5281890452921012	80.02076689651739	Residual	raw:['orthology', 'trimming', 'inference']	0.001
+Exp2_r0-5	bipartition_Euclidean	trimming	1	0.03333333333333142	0.03333333333333142	0.00021880242141345097	0.4972292889178506	Residual	raw:['sub', 'inference']	0.899
+Exp2_r0-5	bipartition_Euclidean	inference	4	14.066666666666677	3.5166666666666693	0.09233462183648168	4.571091360197624	subsample(orthology) x inference	raw:['sub', 'trimming']	0.001
+Exp2_r0-5	bipartition_Euclidean	orthology x inference	8	4.573949384615696	0.571743673076962	0.03002373602329607	0.7431732410188873	subsample(orthology) x inference	residual:['orthology', 'trimming', 'inference']	1.0
+Exp2_r0-5	bipartition_Euclidean	subsample(orthology) x inference	60	46.159654964953035	0.7693275827492172	0.3029953283382518	11.475966207459123	Residual	residual:['trimming']	0.001
+Exp2_r0-5	bipartition_Euclidean	Residual	89	5.966395650431267	0.06703815337563222	0.03916385446275354				
+Exp2_r0-5	bipartition_Euclidean	Total	179	152.34444444444452		1.0				

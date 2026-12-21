@@ -1,0 +1,6 @@
+	of_strict-n400r0	of_strict-n400r1	of_strict-n400r2	of_strict-n400r3	of_strict-n400r4
+of_strict-n400r0	1.0	0.3875	0.395	0.3875	0.3725
+of_strict-n400r1	0.3875	1.0	0.4	0.39	0.4275
+of_strict-n400r2	0.395	0.4	1.0	0.385	0.395
+of_strict-n400r3	0.3875	0.39	0.385	1.0	0.385
+of_strict-n400r4	0.3725	0.4275	0.395	0.385	1.0

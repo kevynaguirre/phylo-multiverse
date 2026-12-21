@@ -1,0 +1,6 @@
+	of_strict-n200r0	of_strict-n200r1	of_strict-n200r2	of_strict-n200r3	of_strict-n200r4
+of_strict-n200r0	1.0	0.19	0.24	0.185	0.195
+of_strict-n200r1	0.19	1.0	0.17	0.185	0.22
+of_strict-n200r2	0.24	0.17	1.0	0.25	0.18
+of_strict-n200r3	0.185	0.185	0.25	1.0	0.22
+of_strict-n200r4	0.195	0.22	0.18	0.22	1.0
