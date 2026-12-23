@@ -67,7 +67,7 @@ snakemake -s workflow/Snakefile_grad -j 4                                       
 python workflow/scripts/analyze.py; python workflow/scripts/analyze_reps.py; python workflow/scripts/analyze_grad.py
 ```
 
-All maximum-likelihood searches used IQ-TREE `--fast` with seed 1. The two OrthoFinder runs, on the same proteomes in two separate installations, produced different locus pools (strict 933 vs 1,027; relaxed 1,709 vs 1,932), whereas the BUSCO pool was identical. Both orthogroup tables are provided, and the exact locus IDs of every sample are in `data/locus_sets/`.
+All maximum-likelihood searches used IQ-TREE `--fast` with seed 1. The two OrthoFinder tables come from the same proteomes but give different locus pools (strict 933 vs 1,027; relaxed 1,709 vs 1,932): the pools of run 1 are identical to those obtained from the preliminary (MCL-stage) orthogroups, which indicates that this run had not completed its final stage. The BUSCO pool was identical. Both orthogroup tables are provided, and the exact locus IDs of every sample are in `data/locus_sets/`.
 
 ## Taxa
 
